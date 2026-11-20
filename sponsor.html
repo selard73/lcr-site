@@ -49,7 +49,7 @@
 .rap{display:grid; grid-template-columns:220px 1fr; gap:22px; align-items:start; max-width:600px; margin:0 auto}
 .rap .mug{border:4px solid var(--ink); box-shadow:7px 7px 0 var(--red-stamp); position:relative; background:var(--wall)}
 .rap .mug img{width:100%; aspect-ratio:3/4; object-fit:cover; object-position:center top; display:block}
-.rap .mug .stamp{position:absolute; left:50%; bottom:10px; transform:translateX(-50%) rotate(-6deg); background:var(--paper-light); font-size:.8rem; white-space:nowrap}
+.rap .mug img[hidden]{display:none}
 .rap .mug .cnav{position:absolute; top:50%; transform:translateY(-50%); background:var(--ink); color:var(--paper-light); border:0; width:32px; height:44px; font-family:var(--disp); font-size:1.1rem; cursor:pointer; opacity:.85}
 .rap .mug .cnav:hover{background:var(--red-stamp); opacity:1}
 .rap .mug .cnav.prev{left:0}
@@ -213,7 +213,7 @@ body.modal-open{overflow:hidden}
           <button class="cnav prev" id="cprev" aria-label="Previous photo" hidden>‹</button>
           <button class="cnav next" id="cnext" aria-label="Next photo" hidden>›</button>
           <div class="cdots" id="cdots" aria-hidden="true"></div>
-          <span class="stamp sm">Parole pending</span></div>
+        </div>
         <div class="sheet">
           <h3 id="rapname"></h3>
           <p class="rnum" id="rapnum"></p>
@@ -421,7 +421,13 @@ body.modal-open{overflow:hidden}
   /* rap-sheet photo carousel */
   let gal = [], gi = 0;
   function galAt(i){
-    if (!gal.length) return;
+    $id("rapimg").hidden = !gal.length;
+    if (!gal.length) {
+      $id("rapimg").removeAttribute("src");
+      $id("cprev").hidden = $id("cnext").hidden = true;
+      $id("cdots").innerHTML = "";
+      return;
+    }
     gi = (i + gal.length) % gal.length;
     $id("rapimg").src = gal[gi];
     const many = gal.length > 1;
@@ -467,11 +473,18 @@ body.modal-open{overflow:hidden}
     });
   }
   wire(box); wire(mg);
-  fetch(LCR.dogsFeed, {mode:"cors"})
+  fetch(LCR.dogsFeed, {mode:"cors", cache:"no-store"})
     .then(r => r.ok ? r.json() : Promise.reject(r.status))
     .then(data => {
-      dogs = (data.dogs||[]).filter(d=>d.photo);
-      if (!dogs.length) throw new Error("empty");
+      // Only the staff-selected sponsor roster. Never fall back to all dogs.
+      if (!Array.isArray(data.sponsors)) throw new Error("sponsor roster unavailable");
+      dogs = data.sponsors.filter(d => d.status !== "adopted");
+      if (!dogs.length) {
+        const msg = `<p class="loading">We're updating our sponsorship list.
+          <a href="${(window.LCR&&LCR.facebook)||"#"}" target="_blank" rel="noopener">Message us on Facebook</a> to sponsor a dog currently at the Ranch.</p>`;
+        box.innerHTML = msg; mg.innerHTML = msg;
+        return;
+      }
       box.innerHTML = dogs.map(pageCard).join("");
       mg.innerHTML = dogs.map(miniCard).join("");
     })

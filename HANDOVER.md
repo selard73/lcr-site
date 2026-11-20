@@ -14,8 +14,12 @@ developer needs to know. Written 2026-09-05.
   (`https://lcr-animal-records.onrender.com/api/public/dogs`) — the site never
   stores its own roster, so it never shows a stale one. Adopted dogs come in the
   feed's `paroled` list and stay on Find a Dog (after the waiting dogs) with a
-  PAROLED stamp and "Adopted <date>"; the homepage strip and the sponsor page
-  read only `dogs`, the ones still waiting. The homepage popup
+  PAROLED stamp and "Adopted <date>"; the homepage strip reads `dogs`.
+  The sponsor page reads the separate staff-selected `sponsors` list, managed
+  in Records → Sponsor page (or “Show on Sponsor an Inmate” on a dog's edit form).
+  All dogs start unselected; staff choose current ranch dogs and remove foster,
+  foster-to-adopt, or departed dogs. Adopted and hidden dogs never appear.
+  The homepage popup
   comes from the same app (`/api/public/announcement`), edited by ranch staff.
 - Read `README.md` for the file map and editing how-tos, `CONTENT-TODO.md` for
   open content questions.
