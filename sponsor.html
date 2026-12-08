@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sponsor an Inmate — Last Chance Ranch of South Carolina</title>
-<meta name="description" content="Sponsor a dog at Last Chance Ranch of South Carolina. Pick your inmate, cover their room and board, and get the Warden's update reports on your dog.">
+<meta name="description" content="Sponsor a pet at Last Chance Ranch of South Carolina. Pick your inmate, cover their room and board, and get the Warden's update reports on your pet.">
 <meta property="og:title" content="Sponsor an Inmate — Last Chance Ranch of South Carolina">
-<meta property="og:description" content="Pick your inmate, put them on your payroll, and get the Warden's update reports. Every sponsored dog is somebody's whole heart on layaway.">
+<meta property="og:description" content="Pick your inmate, put them on your payroll, and get the Warden's update reports. Every sponsored pet is somebody's whole heart on layaway.">
 <meta property="og:image" content="https://lastchanceranchsc.com/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -113,7 +113,7 @@ body.modal-open{overflow:hidden}
     <a class="brand" href="index.html"><img src="img/seal.jpg" alt=""><span><b>Last Chance Ranch</b><small>of South Carolina · Aiken, SC</small></span></a>
     <button class="navtoggle" aria-expanded="false" aria-controls="nav">Menu</button>
     <ul class="nav" id="nav">
-      <li><a href="dogs/index.html">Find a Dog</a></li>
+      <li><a href="dogs/index.html">Find A Pet</a></li>
       <li><a href="adopt.html">Adopt</a></li>
       <li><a href="foster.html">Foster</a></li>
       <li><a href="volunteer.html">Volunteer</a></li>
@@ -129,8 +129,8 @@ body.modal-open{overflow:hidden}
 <section class="dark pageh">
   <div class="wrap center">
     <p class="eyebrow">Sponsor an inmate</p>
-    <h1>Put a dog on your payroll</h1>
-    <p class="lead narrow">Can't adopt right now? Sponsor an inmate instead. Your monthly gift covers one dog's food, meds, and vet care while they wait for parole — and the Warden keeps you posted on how your dog is doing.</p>
+    <h1>Put a pet on your payroll</h1>
+    <p class="lead narrow">Can't adopt right now? Sponsor an inmate instead. Your monthly gift covers one pet's food, meds, and vet care while they wait for parole — and the Warden keeps you posted on how your pet is doing.</p>
     <div class="btns center" style="margin-top:22px">
       <button class="btn red" id="startbtn">Start — pick your inmate</button>
     </div>
@@ -171,7 +171,7 @@ body.modal-open{overflow:hidden}
         <dd>Still eligible. Still waiting. Still absolutely certain today is the day. Your support keeps his tail at regulation wag while he waits.</dd>
       </dl>
     </div>
-    <p class="center" style="margin-top:26px;color:var(--muted);font-family:var(--type);font-size:.85rem">Reports are written by actual humans about your actual dog. Frequency varies with rescue chaos.</p>
+    <p class="center" style="margin-top:26px;color:var(--muted);font-family:var(--type);font-size:.85rem">Reports are written by actual humans about your actual pet. Frequency varies with rescue chaos.</p>
   </div>
 </section>
 
@@ -179,7 +179,7 @@ body.modal-open{overflow:hidden}
   <div class="wrap two">
     <div>
       <h3>Rather adopt or foster?</h3>
-      <p>Sponsorship is wonderful. A couch is better. If your situation changes, your sponsored dog would love to discuss a transfer to your custody.</p>
+      <p>Sponsorship is wonderful. A couch is better. If your situation changes, your sponsored pet would love to discuss a transfer to your custody.</p>
       <div class="btns"><a class="btn ghost" href="adopt.html">How to adopt</a><a class="btn ghost" href="foster.html">Foster instead</a></div>
     </div>
     <div>
@@ -282,8 +282,8 @@ body.modal-open{overflow:hidden}
           <li id="crec">Set it to <strong>repeat monthly</strong> in Cash App.</li>
         </ol>
         <div class="btns center" style="margin-bottom:8px"><a class="btn red" id="cashbtn" href="#" target="_blank" rel="noopener">Open Cash App</a></div>
-        <p style="font-size:.85rem;margin:-2px 0 12px">Prefer PayPal? <a data-link="paypal" href="#" target="_blank" rel="noopener">paypal.me/LastChanceRanchSC</a> — same note, same dog.</p>
-        <p style="color:var(--muted);font-size:.82rem">The Warden's office will confirm by email and your first Inmate Update Report will follow. Thank you — you just made a dog's whole month.</p>
+        <p style="font-size:.85rem;margin:-2px 0 12px">Prefer PayPal? <a data-link="paypal" href="#" target="_blank" rel="noopener">paypal.me/LastChanceRanchSC</a> — same note, same pet.</p>
+        <p style="color:var(--muted);font-size:.82rem">The Warden's office will confirm by email and your first Inmate Update Report will follow. Thank you — you just made a pet's whole month.</p>
       </div>
     </div>
   </div>
@@ -305,9 +305,9 @@ body.modal-open{overflow:hidden}
       <div>
         <h4>Get involved</h4>
         <ul>
-          <li><a href="dogs/index.html">Adoptable dogs</a></li>
+          <li><a href="dogs/index.html">Adoptable pets</a></li>
           <li><a href="adopt.html">How to adopt</a></li>
-          <li><a href="foster.html">Foster a dog</a></li>
+          <li><a href="foster.html">Foster a pet</a></li>
           <li><a href="volunteer.html">Volunteer</a></li>
           <li><a href="donate.html">Donate</a></li>
           <li><a href="sponsor.html">Sponsor an inmate</a></li>
@@ -330,7 +330,7 @@ body.modal-open{overflow:hidden}
 </footer>
 <script>document.getElementById("yr").textContent=new Date().getFullYear()</script>
 <script src="assets/dogs.js?v=13"></script>
-<script src="assets/site.js?v=22"></script>
+<script src="assets/site.js?v=23"></script>
 
 <!--/FOOTER-->
 <script>
@@ -399,7 +399,7 @@ body.modal-open{overflow:hidden}
   document.querySelectorAll(".mback[data-back]").forEach(b => b.addEventListener("click", () => show(b.dataset.back)));
 
   function fill(){
-    document.querySelectorAll("[data-dog]").forEach(e => e.textContent = state.dog || "your dog");
+    document.querySelectorAll("[data-dog]").forEach(e => e.textContent = state.dog || "your pet");
     document.querySelectorAll("[data-dogup]").forEach(e => e.textContent = (state.dog||"your dog").toUpperCase());
   }
   function setDog(d){
@@ -481,7 +481,7 @@ body.modal-open{overflow:hidden}
       dogs = data.sponsors.filter(d => d.status !== "adopted");
       if (!dogs.length) {
         const msg = `<p class="loading">We're updating our sponsorship list.
-          <a href="${(window.LCR&&LCR.facebook)||"#"}" target="_blank" rel="noopener">Message us on Facebook</a> to sponsor a dog currently at the Ranch.</p>`;
+          <a href="${(window.LCR&&LCR.facebook)||"#"}" target="_blank" rel="noopener">Message us on Facebook</a> to sponsor a pet currently at the Ranch.</p>`;
         box.innerHTML = msg; mg.innerHTML = msg;
         return;
       }
@@ -490,7 +490,7 @@ body.modal-open{overflow:hidden}
     })
     .catch(() => {
       const msg = `<p class="loading">We can't reach the kennel roster right now — but you can still sponsor!
-        <a href="${(window.LCR&&LCR.facebook)||"#"}" target="_blank" rel="noopener">Message us on Facebook</a> and we'll match you with a dog who needs it most.</p>`;
+        <a href="${(window.LCR&&LCR.facebook)||"#"}" target="_blank" rel="noopener">Message us on Facebook</a> and we'll match you with a pet who needs it most.</p>`;
       box.innerHTML = msg; mg.innerHTML = msg;
     });
 

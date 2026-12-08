@@ -133,7 +133,7 @@
       .catch(() => {
         const fb = (window.LCR && LCR.facebook) || "#";
         const msg = `<p class="loading">We can't reach the kennel roster right now.
-          <a href="${LCR.dogsPage || LCR.dogsFeed}">See the dogs here</a> or
+          <a href="${LCR.dogsPage || LCR.dogsFeed}">See the pets here</a> or
           <a href="${fb}" target="_blank" rel="noopener">message us on Facebook</a>.</p>`;
         if (grid) { grid.innerHTML = msg; const c = $("#dogcount"); if (c) c.textContent = "—"; }
         if (prev) prev.innerHTML = msg;
