@@ -53,6 +53,14 @@
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@500;700&family=Special+Elite&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css?v=24">
 <link rel="canonical" href="https://lastchanceranchsc.com/">
+<style>
+  #raffle { background:var(--paper-light); padding:15px 0 12px; text-align:center; line-height:1.3 }
+  #raffle div.wrap { display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:12px 32px }
+  #raffle strong { font:700 1.25rem/1.3 var(--cond); text-transform:uppercase; letter-spacing:.035em }
+  #raffle div p { margin:3px 0 0; font-size:.975rem }
+  #raffle .raffle-note { margin-top:9px; font-size:.82rem; color:var(--ink-soft) }
+  #raffle a:focus-visible { outline:3px solid var(--ink); outline-offset:4px }
+</style>
 </head>
 <body data-root="" data-popup="home">
 <!--HEADER-->
@@ -74,6 +82,28 @@
 
 <!--/HEADER-->
 <main id="main">
+<aside id="raffle" aria-label="New Year’s raffle" hidden>
+  <div class="wrap">
+    <div>
+      <strong>New Year’s Raffle · $2 per ticket</strong>
+      <p>Pick your prize. Drawing January 3, 2027 at 11 AM ET.</p>
+    </div>
+    <a class="btn red" href="https://www.zeffy.com/en-US/ticketing/take-a-chance-on-last-chance-ranch-2027-new-years-raffle-drawing-january--3">Buy Raffle Tickets</a>
+  </div>
+  <p class="wrap raffle-note">Net proceeds help Last Chance Ranch of South Carolina feed and care for rescue dogs and cats. This is our first raffle, so we have no prior raffle receipts to report.</p>
+</aside>
+<script>
+  (() => {
+    const raffle = document.getElementById('raffle');
+    const drawing = Date.parse('2027-01-03T11:00:00-05:00');
+    function showUntilDrawing() {
+      const remaining = drawing - Date.now();
+      raffle.hidden = remaining <= 0;
+      if (remaining > 0) setTimeout(showUntilDrawing, Math.min(remaining, 2147483647));
+    }
+    showUntilDrawing();
+  })();
+</script>
 
 <section class="hero">
   <div class="wrap">
