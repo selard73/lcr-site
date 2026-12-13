@@ -60,7 +60,11 @@
   if (window.LCR) {
     $$("[data-link]").forEach(a => { const v = LCR[a.dataset.link]; if (v) a.href = v; });
     $$("[data-text]").forEach(e => { const v = LCR[e.dataset.text]; if (v) e.textContent = v; });
-    $$("[data-mail]").forEach(a => { a.href = "mailto:" + LCR.email; a.textContent = a.textContent || LCR.email; });
+    $$("[data-mail]").forEach(a => {
+      const email = a.closest(".site-footer") ? "info@lcrsc.org" : LCR.email;
+      a.href = "mailto:" + email;
+      a.textContent = a.textContent || email;
+    });
     $$("[data-tel]").forEach(a => { a.href = "tel:" + LCR.phone.replace(/\D/g, ""); });
   }
 
