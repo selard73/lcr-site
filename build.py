@@ -45,6 +45,23 @@ def inject(page: pathlib.Path):
 def e(s): return html.escape(str(s or ""))
 
 def dog_page(d):
+    # Keep old bookmarks working after an adopted dog's file moves to Records.
+    if d.get("adoptedProfile"):
+        url, name = e(d["adoptedProfile"]), e(d["name"])
+        return f'''<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{name} was adopted — Last Chance Ranch of South Carolina</title>
+<link rel="canonical" href="{url}">
+<meta http-equiv="refresh" content="0; url={url}">
+<meta property="og:title" content="{name} was adopted!">
+<meta property="og:image" content="{SITE}/img/dogs/{e(d['key'])}.jpg">
+</head>
+<body><p>{name} was adopted! <a href="{url}">View {name}’s profile</a></p></body>
+</html>
+'''
     pair = d.get("pair")
     title = f"{d['name']} & {pair['name']}" if pair else d["name"]
     num = f"#{d['num']} & #{pair['num']}" if pair else f"#{d['num']}"

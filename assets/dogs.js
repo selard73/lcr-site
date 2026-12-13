@@ -17,21 +17,13 @@
      conditions  parole conditions (one line)
      history / medical  optional paragraphs (HTML allowed) — accordions
      adoptapet  optional link
+     adoptedProfile  redirect a retired listing to its adopted record
      hidden   true → not shown anywhere (adopted, on hold, unconfirmed)
      pair     {num, name} → bonded pair, must be adopted together
    ============================================================ */
 window.DOGS = [
-  { key:"blue", num:"34", name:"Blue", aka:"Bleu", rank:"The Blue-Eyed Bandit · Yard Boss",
-    blurb:"Ice-blue eyes, zero chill, and a belly-rub success rate of 100%.",
-    breed:"Catahoula Leopard Dog mix", sex:"Neutered male", age:"About 2 years", weight:"52.5 lbs",
-    energy:"High", kids:"TBD", dogs:"Yes", cats:"TBD", status:"Available",
-    report:["Very social","People friendly","Dog friendly","Loves to play and run","Needs structure & daily exercise"],
-    notes:[
-      "Inmate #34 is wanted in at least three counties for the same offense: <strong>making eye contact.</strong> Those eyes are <strong>ice-blue</strong>, they are legally a weapon, and Blue deploys them on every volunteer and visitor who comes down the row. Nobody has finished a shift without giving him a belly rub. Nobody.",
-      "Blue is serving time for circumstances beyond his control. He has proven to be a model inmate — <strong>very social, friendly with people and dogs</strong>, and a full-tilt believer that every yard time is the best day of his life. He runs like he's being paid per lap.",
-      "He's ready for early release into a committed home with <strong>structure, exercise</strong>, and a couch he's technically not allowed on. <span class='rec'>(PAROLE) is recommended.</span>"],
-    conditions:"An approved adopter willing to provide structure, exercise, and a lifelong commitment.",
-    adoptapet:"https://www.adoptapet.com/shelter/297699#available-pets" },
+  { key:"blue", num:"34", name:"Blue", status:"Adopted", hidden:true,
+    adoptedProfile:"https://lcr-animal-records.onrender.com/dogs/blue" },
 
   { key:"isaiah", num:"35", name:"Isaiah", aka:"", rank:"Snuggle Officer",
     blurb:"A smooth operator whose cuddle skills should honestly require a permit.",
