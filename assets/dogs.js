@@ -120,8 +120,8 @@ window.DOGS = [
 /* Site-wide links & contact — used by every page. */
 window.LCR = {
   name: "Last Chance Ranch of South Carolina",
-  apply:  "https://form.jotform.com/261266940400047",   // adoption application
-  foster: "https://form.jotform.com/261407369955064",   // foster application
+  apply:  "https://form.jotform.com/263457952929171",   // adoption application
+  foster: "https://form.jotform.com/263458602516156",   // foster application
   donate: "https://cash.app/$LastChanceRanchSC",
   paypal: "https://paypal.me/LastChanceRanchSC",
   facebook: "https://www.facebook.com/profile.php?id=61582497165034",

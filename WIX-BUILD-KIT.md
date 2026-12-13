@@ -91,8 +91,8 @@ social links: Facebook · TikTok · YouTube · Petfinder
 | Purpose | URL |
 |---|---|
 | Adoptable dogs (records app) | https://lcr-animal-records.onrender.com/dogs — later https://dogs.lastchanceranchsc.com |
-| Adoption application (JotForm) | https://form.jotform.com/261266940400047 |
-| Foster application (JotForm) | https://form.jotform.com/261407369955064 |
+| Adoption application (JotForm) | https://form.jotform.com/263457952929171 |
+| Foster application (JotForm) | https://form.jotform.com/263458602516156 |
 | Donate (Cash App) | https://cash.app/$LastChanceRanchSC |
 | Facebook | https://www.facebook.com/profile.php?id=61582497165034 |
 | TikTok | https://www.tiktok.com/@last.chance.ranch03 |
