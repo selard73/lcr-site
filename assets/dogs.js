@@ -122,6 +122,7 @@ window.LCR = {
   quiz: "https://pawtner-in-crime.onrender.com",
   // The rescue's own animal records — the live source for adoptable dogs.
   dogsFeed: "https://lcr-animal-records.onrender.com/api/public/dogs",
+  dogsPage: "https://lcr-animal-records.onrender.com/dogs",
   phone: "(803) 479-8408",
   email: "info@lcrsc.org",
   city: "Aiken, SC"
